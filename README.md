@@ -55,7 +55,7 @@ This project tested that hypothesis using JB Hi-Fi's transactional data (staff p
 
 ## Report
 
-The full written report, including detailed methodology, experiments, hyperparameter tuning, and results, is available in [`report/`](./report).
+The full written report, including detailed methodology, experiments, hyperparameter tuning, and results.
 
 ## License
 
